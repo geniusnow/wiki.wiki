@@ -16,7 +16,7 @@ https://www-shop-uat.test.hihonor.com/uk/phones/honor-magic4-pro/
 https://www-shop-uat.test.hihonor.com/fr/buy/?productId=18133463819540
 
 ## DE
-https://www-shop-uat.test.hihonor.com/de/buy/?productId=18149755011770
+https://www-shop-uat.test.hihonor.com/de/buy/?productId=18149755011770/
 https://www-shop-sit.test.hihonor.com/de/phones/DephoneX1/buy/
 https://www-shop-sit.test.hihonor.com/de/phones/DE02/buy/
 
