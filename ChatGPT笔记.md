@@ -21,3 +21,8 @@ https://www.chatxiaoyue.love/
 https://chat.aivvm.com/zh  
 https://pocketgpt.000webhostapp.com/chat  
 https://maymay5.com/newchatgpt.html   
+
+### Fake GPT
+1. 浏览器安装ChatGPT Auth Helper插件  
+2. 获取Auth token：https://ai.fakeopen.com/auth  
+3. 使用Access Token登录：https://chat.zhile.io/  
