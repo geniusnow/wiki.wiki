@@ -5,7 +5,9 @@ https://www-shop-uat.test.hihonor.com/my/accessories/testing-large-screen/buy-te
 
 ### 分享赚
 [售价RM30，线上激励比例40%](https://www-shop-uat.test.hihonor.com/my/buy/?productId=10060372142681)
+
 [售价RM49，线上激励比例5%](https://www-shop-uat.test.hihonor.com/my/buy/?productId=10060848741070)
+
 https://www-shop-uat.test.hihonor.com/my/accessories/mytestbbom20220318/buy/?cid=70000992&wi=mid:10990,fid:24_006014050000201,cid:70000992,wi:trinity&share_channel=personal
 
 
