@@ -1,9 +1,17 @@
 ## MY
-https://www-shop-sit.test.hihonor.com/my/phones/testMYphoneX/buy/
+
+https://www-sit.test.hihonor.com/my/support/phones/honor-50/
 
 https://www-shop-uat.test.hihonor.com/my/accessories/testing-large-screen/buy-testing/
 
-### 分享赚
+https://www-shop-sit.test.hihonor.com/my/phones/testMYphoneX/buy/
+
+
+#### 活动页
+
+https://www-sit.test.hihonor.com/my/offer/activity/
+
+#### 分享赚
 [售价RM30，线上激励比例40%](https://www-shop-uat.test.hihonor.com/my/buy/?productId=10060372142681)
 
 [售价RM49，线上激励比例5%](https://www-shop-uat.test.hihonor.com/my/buy/?productId=10060848741070)
@@ -13,15 +21,19 @@ https://www-shop-uat.test.hihonor.com/my/accessories/mytestbbom20220318/buy/?cid
 
 ## UK
 
-https://www-shop-uat.test.hihonor.com/uk/laptops/UKTestGBOM20220622/buy/ 
+https://www-shop-uat.test.hihonor.com/uk/phones/honor-magic4-pro/buy/
 
-https://www-shop-uat.test.hihonor.com/uk/phones/honor-magic4-pro/
+https://www-shop-uat.test.hihonor.com/uk/phones/honor-70/buy/
+
+https://www-shop-uat.test.hihonor.com/uk/buy/?productId=18244447385715
+
+https://www-shop-uat.test.hihonor.com/uk/laptops/UKTestGBOM20220622/buy/
 
 ## FR
 https://www-shop-uat.test.hihonor.com/fr/buy/?productId=18133463819540
 
 ## DE
-https://www-shop-uat.test.hihonor.com/de/buy/?productId=18149755011770/ 
+https://www-shop-uat.test.hihonor.com/de/buy/?productId=18149755011770
 
 https://www-shop-sit.test.hihonor.com/de/phones/DephoneX1/buy/ 
 
