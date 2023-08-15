@@ -26,3 +26,5 @@ https://maymay5.com/newchatgpt.html
 1. 浏览器安装ChatGPT Auth Helper插件  
 2. 获取Auth token：https://ai.fakeopen.com/auth  
 3. 使用Access Token登录：https://chat.zhile.io/  
+
+教程：https://github.com/pengzhile/pandora  
