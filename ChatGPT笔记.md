@@ -1,8 +1,13 @@
+### GPT官网
+https://chat.openai.com
+https://claude.ai
+
+### 好用的第三方站点
 https://chat.ylokh.xyz/  
 https://chat.ramxn.dev/chat/  
 https://dongsiqie-gpt.zeabur.app/  
 https://wrtn.ai/  
-https://poe.com/1GPT4Free  
+
 https://free-ai.ninomae1995.repl.co/  
 https://chat-shared1.zhile.io/shared.html  
 https://curva-wbdi.onrender.com/  
