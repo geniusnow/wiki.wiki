@@ -9,7 +9,7 @@ https://www-shop-sit.test.hihonor.com/my/phones/testMYphoneX/buy/
 
 #### 活动页
 
-https://www-sit.test.hihonor.com/my/offer/activity/
+`https://www-sit.test.hihonor.com/my/offer/activity/`
 
 #### 分享赚
 [售价RM30，线上激励比例40%](https://www-shop-uat.test.hihonor.com/my/buy/?productId=10060372142681)
@@ -20,6 +20,12 @@ https://www-shop-uat.test.hihonor.com/my/accessories/mytestbbom20220318/buy/?cid
 
 
 ## UK
+
+#### 活动页
+
+https://www-shop-uat.test.hihonor.com/uk/shop/
+
+#### 测试商品
 
 https://www-shop-uat.test.hihonor.com/uk/phones/honor-magic4-pro/buy/
 
